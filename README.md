@@ -79,6 +79,19 @@ Single self-contained `index.html` (inline CSS/JS). Shares the Carino navbar
 carino.systems. No build step, no external runtime dependencies (Google Fonts
 are progressive-enhancement only).
 
+## Dependencies per platform
+
+Use: any current browser on Linux, macOS or Windows, nothing to install.
+
+The tests (`node --test tests/*.test.mjs`) need Node 20+, no packages:
+
+```
+sudo dnf install nodejs                   # Fedora (on an Atomic desktop, inside a toolbox)
+sudo apt install nodejs                   # Debian 13+ / Ubuntu
+brew install node                         # macOS, Homebrew
+winget install --id OpenJS.NodeJS.LTS     # Windows
+```
+
 ## Notes
 
 - Pure-JS hashes (MD5 / SHA-3 / CRC32) are skipped above 8 MB to avoid freezing
