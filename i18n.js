@@ -9,6 +9,7 @@
 
 const I18N = {
     es: {
+        'JavaScript licence information': 'Información de licencias de JavaScript',
         'Late shift.': 'Turno nocturno.',
         'Good morning.': 'Buenos días.',
         'Good afternoon.': 'Buenas tardes.',
@@ -217,6 +218,7 @@ const I18N = {
         'Large input: steps cover the first {n} bytes.': 'Entrada grande: los pasos cubren los primeros {n} bytes.',
     },
     'pt-BR': {
+        'JavaScript licence information': 'Informações de licença do JavaScript',
         'Late shift.': 'Turno da noite.',
         'Good morning.': 'Bom dia.',
         'Good afternoon.': 'Boa tarde.',
@@ -416,6 +418,7 @@ const I18N = {
         'Large input: steps cover the first {n} bytes.': 'Entrada grande: os passos cobrem os primeiros {n} bytes.',
     },
     ja: {
+        'JavaScript licence information': 'JavaScriptのライセンス情報',
         'Late shift.': '夜勤お疲れさま。',
         'Good morning.': 'おはようございます。',
         'Good afternoon.': 'こんにちは。',
@@ -615,6 +618,7 @@ const I18N = {
         'Large input: steps cover the first {n} bytes.': '大きな入力のため、手順は最初の {n} バイトだけを扱います。',
     },
     ru: {
+        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
         'Late shift.': 'Ночная смена.',
         'Good morning.': 'Доброе утро.',
         'Good afternoon.': 'Добрый день.',
