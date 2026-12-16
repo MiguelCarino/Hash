@@ -34,6 +34,7 @@
        (shared across *.carino.systems) > localStorage > Gold & Black. -->
   <meta name="theme-color" content="#050505" id="carinoThemeColor">
   <script>
+  // @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0-or-later
   (function () {
     var d = document.documentElement, t = null;
     function pick(v) { return v === 'gold' ? 'gold' : (v === 'color' || v === 'colour') ? 'color' : null; }
@@ -46,6 +47,7 @@
     var meta = document.getElementById('carinoThemeColor');
     if (meta) meta.content = t === 'gold' ? '#050505' : (dark ? '#0e1420' : '#eef3fc');
   })();
+  // @license-end
   </script>
   <link rel="stylesheet" href="fonts/carino-fonts.css">
 
@@ -340,6 +342,10 @@
     <p data-i18n>Progress is saved in this browser only. No account, nothing sent anywhere.</p>
     <p><a href="https://password.carino.systems/" data-i18n>Password: make and split passwords</a></p>
   </div>
+  <!-- The navbar's About window shows this in its Licence tab. -->
+  <div data-carino-licence hidden>
+    <p class="cn-third"><span data-i18n>JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.</span> <a href="jslicense.html" rel="jslicense">jslicense.html</a></p>
+  </div>
 
   <!-- Reset confirmation (Branding modal; toggled with [hidden]) -->
   <div class="modal-scrim" id="resetModal" hidden>
@@ -381,6 +387,7 @@
   <div class="toast ok" id="toast" role="status"></div>
 
 <script>
+// @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0-or-later
 'use strict';
 /* ==========================================================================
    Carino Hash — from-scratch, instrumented hash primitives + a single unified
@@ -1399,6 +1406,7 @@ try{ const k='hash.__probe'; localStorage.setItem(k,'1'); localStorage.removeIte
 buildSlices(); renderInMeta();
 // carino-ui.js is deferred: it has run by DOMContentLoaded.
 document.addEventListener('DOMContentLoaded',()=>{ slices=CarinoUI.slices({ menu:$('#sliceMenu'), onRoute:route }); });
+// @license-end
 </script>
 <script src="carino-navbar.js" data-app="Hash" data-repo="Hash" data-license="AGPL-3.0" defer></script>
 <script src="carino-theme.js" data-mark="logo.svg" data-mark-color="logo-color.svg" defer></script>
